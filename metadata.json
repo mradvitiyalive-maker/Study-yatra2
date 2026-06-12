@@ -1,0 +1,6 @@
+{
+  "name": "Study Yatra",
+  "description": "Class 11, 12, and Droppers ke liye JEE, NEET aur CBSE PYQs, chapter-wise practice, videos, doubt support aur guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
